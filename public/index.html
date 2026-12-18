@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore academics, student life, and admissions at Northfield Academy, an independent day school for grades 6–12."
+    />
+    <meta name="theme-color" content="#211b10" />
+    <title>Northfield Academy — A place to become</title>
+    <link rel="icon" href="/crest.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-inner wrap">
+        <a class="brand" href="#top" aria-label="Northfield Academy, home">
+          <img src="/crest.svg" width="38" height="42" alt="" />
+          <span><strong>Northfield</strong><small>Academy</small></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          hidden
+        >
+          Menu
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#about">Our approach</a>
+          <a href="#academics">Academics</a>
+          <a href="#student-life">Student life</a>
+          <a class="nav-admissions" href="#admissions"
+            >Admissions <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="/images/campus.jpg"
+          alt=""
+          width="2160"
+          height="1414"
+          fetchpriority="high"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-inner wrap">
+          <div class="hero-copy">
+            <p class="eyebrow hero-kicker">
+              <span></span> An independent day school · Grades 6–12
+            </p>
+            <p class="hero-overline">Curiosity has a home.</p>
+            <h1 id="hero-title">A place<br />to <em>become.</em></h1>
+            <p class="hero-description">
+              An education that begins with curiosity. And takes you further
+              than you imagined.
+            </p>
+            <a class="button button-gold" href="#about"
+              >Explore the school <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <div class="hero-foot">
+            <a class="scroll-link" href="#about"
+              ><span class="scroll-icon" aria-hidden="true">↓</span> A school in
+              its own element</a
+            >
+            <p class="frame-label">
+              <span aria-hidden="true"></span> Northfield · Est. in possibility
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="intro chapter chapter-about"
+        id="about"
+        tabindex="-1"
+        aria-labelledby="about-title"
+      >
+        <div class="wrap intro-grid">
+          <div class="chapter-aside">
+            <p class="eyebrow section-label">
+              <span>01</span> / The Northfield difference
+            </p>
+            <span class="chapter-rule" aria-hidden="true"></span>
+            <p class="chapter-note">
+              A thoughtful beginning makes room for many different futures.
+            </p>
+          </div>
+          <div class="chapter-copy">
+            <p class="eyebrow mobile-label">01 / Our approach</p>
+            <h2 id="about-title">
+              Rooted in purpose.<br /><em>Open to possibility.</em>
+            </h2>
+            <p class="body-copy">
+              The best education doesn’t tell students who to be. It gives them
+              the room, the challenge, and the confidence to find out for
+              themselves.
+            </p>
+            <a class="text-link" href="#campus-tour"
+              >Take a closer look <span aria-hidden="true">↓</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="campus-tour"
+        id="campus-tour"
+        aria-labelledby="tour-title"
+      >
+        <div class="wrap tour-grid">
+          <div class="tour-copy">
+            <p class="eyebrow section-label">
+              <span>Take a look</span> / Life at Northfield
+            </p>
+            <h2 id="tour-title">
+              The everyday,<br /><em>seen differently.</em>
+            </h2>
+            <p class="body-copy">
+              Every day holds something worth discovering. Choose a view to step
+              into the Northfield experience.
+            </p>
+            <fieldset class="photo-tour-choices">
+              <legend>Choose a view</legend>
+              <label
+                ><input
+                  id="view-campus"
+                  type="radio"
+                  name="campus-view"
+                  aria-controls="photo-campus"
+                  checked
+                />
+                <span>01</span> Campus</label
+              >
+              <label
+                ><input
+                  id="view-classroom"
+                  type="radio"
+                  name="campus-view"
+                  aria-controls="photo-classroom"
+                />
+                <span>02</span> Classroom</label
+              >
+              <label
+                ><input
+                  id="view-life"
+                  type="radio"
+                  name="campus-view"
+                  aria-controls="photo-life"
+                />
+                <span>03</span> Student life</label
+              >
+            </fieldset>
+          </div>
+          <div class="tour-visual" aria-label="Selected Northfield scene">
+            <figure id="photo-campus" class="tour-frame">
+              <img
+                src="/images/campus.jpg"
+                alt="Brick academic building beyond a sunlit lawn"
+                width="2160"
+                height="1414"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>01</span> Campus · A view from the lawn
+              </figcaption>
+            </figure>
+            <figure id="photo-classroom" class="tour-frame">
+              <img
+                src="/images/academics.jpg"
+                alt="Students seated together in a classroom"
+                width="960"
+                height="598"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>02</span> Classroom · Learning together
+              </figcaption>
+            </figure>
+            <figure id="photo-life" class="tour-frame">
+              <img
+                src="/images/student-life.jpg"
+                alt="A group of friends spending time together outdoors"
+                width="960"
+                height="540"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>03</span> Student life · Time with friends
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="experiences"
+        aria-label="Academic and student life chapters"
+      >
+        <article
+          class="story story-academics"
+          id="academics"
+          tabindex="-1"
+          aria-labelledby="academics-title"
+        >
+          <div class="wrap story-grid">
+            <div class="story-image">
+              <img
+                src="/images/academics.jpg"
+                alt="Students seated together in a classroom"
+                loading="lazy"
+                width="960"
+                height="598"
+              />
+            </div>
+            <div class="story-copy">
+              <p class="eyebrow section-label"><span>02</span> / Academics</p>
+              <h2 id="academics-title">Ask better<br /><em>questions.</em></h2>
+              <p class="body-copy">
+                From seminar discussions to hands-on projects, students learn to
+                test ideas, work together, and make connections across subjects.
+              </p>
+              <span class="story-marker" aria-hidden="true"
+                >A curious mind is always in session.</span
+              >
+            </div>
+          </div>
+        </article>
+        <article
+          class="story story-life"
+          id="student-life"
+          tabindex="-1"
+          aria-labelledby="student-life-title"
+        >
+          <div class="wrap story-grid">
+            <div class="story-image">
+              <img
+                src="/images/student-life.jpg"
+                alt="A group of friends spending time together outdoors"
+                loading="lazy"
+                width="960"
+                height="540"
+              />
+            </div>
+            <div class="story-copy">
+              <p class="eyebrow section-label">
+                <span>03</span> / Student life
+              </p>
+              <h2 id="student-life-title">Find your<br /><em>people.</em></h2>
+              <p class="body-copy">
+                On the field, on stage, and in student-led clubs, there’s room
+                to try something new and find a community that shares your
+                interests.
+              </p>
+              <span class="story-marker" aria-hidden="true"
+                >Many interests. One close community.</span
+              >
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section
+        class="admissions"
+        id="admissions"
+        tabindex="-1"
+        aria-labelledby="admissions-title"
+      >
+        <div class="wrap admissions-layout">
+          <div class="admissions-intro">
+            <p class="eyebrow section-label"><span>04</span> / Admissions</p>
+            <h2 id="admissions-title">
+              Your next chapter <em>starts here.</em>
+            </h2>
+            <p class="body-copy">
+              Considering Northfield for grades 6–12? Here’s what to look for as
+              you explore the school and plan your next step.
+            </p>
+          </div>
+          <ol class="admissions-steps">
+            <li>
+              <span class="step-number">01</span>
+              <div>
+                <h3>Get to know Northfield</h3>
+                <p>
+                  Explore <a href="#academics">academics</a> and
+                  <a href="#student-life">student life</a> together. Note the
+                  classes, activities, and questions you’d like to bring to a
+                  visit.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">02</span>
+              <div>
+                <h3>Imagine a day here</h3>
+                <p>
+                  Ask to see a class in session, meet a current student, and
+                  learn how new students settle in. Tour bookings aren’t
+                  available on this demo site.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">03</span>
+              <div>
+                <h3>Plan your application</h3>
+                <p>
+                  Check the entry grade, application timeline, and required
+                  materials with the school. This demo doesn’t accept
+                  applications or collect student information.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Northfield Academy, back to top"
+        >
+          <img src="/crest.svg" width="38" height="42" alt="" />
+          <span><strong>Northfield</strong><small>Academy</small></span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">Our approach</a>
+          <a href="#academics">Academics</a>
+          <a href="#student-life">Student life</a>
+          <a href="#admissions">Admissions</a>
+        </nav>
+        <a class="back-top" href="#top"
+          >Back to top <span aria-hidden="true">↑</span></a
+        >
+      </div>
+      <div class="wrap footer-note">
+        <p>A fictional independent school website.</p>
+        <p>Made for curious minds.</p>
+      </div>
+    </footer>
+  </body>
+</html>
