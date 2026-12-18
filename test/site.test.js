@@ -49,7 +49,7 @@ test('the campus photo tour has a default choice and a matching panel for each r
   for (const [choice] of choices) {
     const [, id] = choice.match(/\bid="([^"]+)"/);
     const [, panel] = choice.match(/\baria-controls="([^"]+)"/);
-    assert.ok(html.includes(`<figure id="${panel}">`));
+    assert.match(html, new RegExp(`<figure\\b[^>]*\\bid="${panel}"`));
     assert.ok(css.includes(`:has(#${id}:checked) #${panel}`));
   }
 });
